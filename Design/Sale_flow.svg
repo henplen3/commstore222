@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1500" viewBox="0 0 1300 1500">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="57" font-family="Calibri,Arial" font-size="32" font-weight="bold">Atomic counter sale flowchart</text>
+<rect x="340" y="100" width="620" height="90" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="340" y="100" width="620" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="354" y="133" font-family="Calibri,Arial" font-size="24" font-weight="bold">Select customer and prepare cart</text>
+<polygon points="650.0,250 960,320.0 650.0,390 340,320.0" fill="#f5f5f5" stroke="#444" stroke-width="2"/>
+<text x="457" y="323" font-family="Calibri,Arial" font-size="23" font-weight="bold">Cart valid?</text>
+<rect x="340" y="460" width="620" height="100" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="340" y="460" width="620" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="354" y="493" font-family="Calibri,Arial" font-size="24" font-weight="bold">Begin transaction and insert order header</text>
+<polygon points="650.0,650 960,720.0 650.0,790 340,720.0" fill="#f5f5f5" stroke="#444" stroke-width="2"/>
+<text x="457" y="723" font-family="Calibri,Arial" font-size="23" font-weight="bold">Stock and price valid?</text>
+<rect x="340" y="900" width="620" height="100" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="340" y="900" width="620" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="354" y="933" font-family="Calibri,Arial" font-size="24" font-weight="bold">Insert line with historical price and cost</text>
+<polygon points="650.0,1080 960,1150.0 650.0,1220 340,1150.0" fill="#f5f5f5" stroke="#444" stroke-width="2"/>
+<text x="457" y="1153" font-family="Calibri,Arial" font-size="23" font-weight="bold">More product lines?</text>
+<rect x="340" y="1330" width="620" height="100" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="340" y="1330" width="620" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="354" y="1363" font-family="Calibri,Arial" font-size="24" font-weight="bold">Write total and audit then COMMIT</text>
+<rect x="25" y="460" width="260" height="160" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="25" y="460" width="260" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="39" y="493" font-family="Calibri,Arial" font-size="24" font-weight="bold">Reject input</text>
+<text x="39" y="543" font-family="Calibri,Arial" font-size="22" font-weight="normal">Show validation</text>
+<text x="39" y="572" font-family="Calibri,Arial" font-size="22" font-weight="normal">No write</text>
+<rect x="25" y="910" width="260" height="170" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="25" y="910" width="260" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="39" y="943" font-family="Calibri,Arial" font-size="24" font-weight="bold">ROLLBACK</text>
+<text x="39" y="993" font-family="Calibri,Arial" font-size="22" font-weight="normal">Undo header</text>
+<text x="39" y="1022" font-family="Calibri,Arial" font-size="22" font-weight="normal">lines and stock</text>
+<text x="39" y="1051" font-family="Calibri,Arial" font-size="22" font-weight="normal">Show error</text>
+<path d="M650,190 L650,250" stroke="#555" stroke-width="3"/>
+<polygon points="650,250 643.4755169883315,236.49329346470984 656.5244830116685,236.49329346470984" fill="#555"/>
+<path d="M650,390 L650,460" stroke="#555" stroke-width="3"/>
+<polygon points="650,460 643.4755169883315,446.49329346470984 656.5244830116685,446.49329346470984" fill="#555"/>
+<text x="675" y="430" font-family="Calibri,Arial" font-size="20" font-weight="normal">Yes</text>
+<path d="M650,560 L650,650" stroke="#555" stroke-width="3"/>
+<polygon points="650,650 643.4755169883315,636.4932934647098 656.5244830116685,636.4932934647098" fill="#555"/>
+<path d="M650,790 L650,900" stroke="#555" stroke-width="3"/>
+<polygon points="650,900 643.4755169883315,886.4932934647098 656.5244830116685,886.4932934647098" fill="#555"/>
+<text x="675" y="845" font-family="Calibri,Arial" font-size="20" font-weight="normal">Yes</text>
+<path d="M650,1000 L650,1080" stroke="#555" stroke-width="3"/>
+<polygon points="650,1080 643.4755169883315,1066.49329346471 656.5244830116685,1066.49329346471" fill="#555"/>
+<path d="M650,1220 L650,1330" stroke="#555" stroke-width="3"/>
+<polygon points="650,1330 643.4755169883315,1316.49329346471 656.5244830116685,1316.49329346471" fill="#555"/>
+<text x="675" y="1280" font-family="Calibri,Arial" font-size="20" font-weight="normal">No</text>
+<polyline points="340,320 155,320 155,460" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M155,320 L155,460" stroke="#555" stroke-width="3"/>
+<polygon points="155,460 148.47551698833155,446.49329346470984 161.52448301166845,446.49329346470984" fill="#555"/>
+<text x="225" y="350" font-family="Calibri,Arial" font-size="20" font-weight="normal">No</text>
+<polyline points="340,720 155,720 155,910" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M155,720 L155,910" stroke="#555" stroke-width="3"/>
+<polygon points="155,910 148.47551698833155,896.4932934647098 161.52448301166845,896.4932934647098" fill="#555"/>
+<text x="225" y="770" font-family="Calibri,Arial" font-size="20" font-weight="normal">No</text>
+<polyline points="960,1150 1140,1150 1140,720 960,720" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M1140,720 L960,720" stroke="#555" stroke-width="3"/>
+<polygon points="960,720 973.5067065352902,713.4755169883315 973.5067065352902,726.5244830116685" fill="#555"/>
+<text x="1000" y="1200" font-family="Calibri,Arial" font-size="20" font-weight="normal">Yes next product</text>
+<polyline points="155,460 155,145 340,145" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M155,145 L340,145" stroke="#555" stroke-width="3"/>
+<polygon points="340,145 326.49329346470984,151.52448301166845 326.49329346470984,138.47551698833155" fill="#555"/>
+<text x="190" y="210" font-family="Calibri,Arial" font-size="20" font-weight="normal">retry</text>
+<text x="40" y="1483" font-family="Calibri,Arial" font-size="23" font-weight="normal">Any SQL error before commit also reaches ROLLBACK. Successful commit returns the invoice identifier.</text>
+</svg>

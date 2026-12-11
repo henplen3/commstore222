@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="630" viewBox="0 0 1500 630">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="57" font-family="Calibri,Arial" font-size="32" font-weight="bold">Application architecture and trust boundary</text>
+<rect x="45" y="150" width="280" height="220" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="45" y="150" width="280" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="59" y="183" font-family="Calibri,Arial" font-size="24" font-weight="bold">Staff workstation</text>
+<text x="59" y="232" font-family="Calibri,Arial" font-size="21" font-weight="normal">Admin / Sales / Warehouse</text>
+<text x="59" y="260" font-family="Calibri,Arial" font-size="21" font-weight="normal">Windows Forms UI</text>
+<text x="59" y="288" font-family="Calibri,Arial" font-size="21" font-weight="normal">Login and validation</text>
+<rect x="445" y="150" width="370" height="220" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="445" y="150" width="370" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="459" y="183" font-family="Calibri,Arial" font-size="24" font-weight="bold">C# service layer</text>
+<text x="459" y="232" font-family="Calibri,Arial" font-size="21" font-weight="normal">StoreService + Passwords</text>
+<text x="459" y="260" font-family="Calibri,Arial" font-size="21" font-weight="normal">Role checks and parameters</text>
+<text x="459" y="288" font-family="Calibri,Arial" font-size="21" font-weight="normal">SqlTransaction boundaries</text>
+<rect x="935" y="150" width="510" height="220" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="935" y="150" width="510" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="949" y="183" font-family="Calibri,Arial" font-size="24" font-weight="bold">SQL Server Express 2022</text>
+<text x="949" y="233" font-family="Calibri,Arial" font-size="22" font-weight="normal">CosmeticsStoreDB</text>
+<text x="949" y="262" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK FK CHECK UNIQUE indexes</text>
+<text x="949" y="291" font-family="Calibri,Arial" font-size="22" font-weight="normal">Receipt and order history</text>
+<path d="M325,235 L445,235" stroke="#555" stroke-width="3"/>
+<polygon points="445,235 431.49329346470984,241.52448301166845 431.49329346470984,228.47551698833155" fill="#555"/>
+<text x="345" y="218" font-family="Calibri,Arial" font-size="20" font-weight="normal">input</text>
+<path d="M815,235 L935,235" stroke="#555" stroke-width="3"/>
+<polygon points="935,235 921.4932934647098,241.52448301166845 921.4932934647098,228.47551698833155" fill="#555"/>
+<text x="830" y="218" font-family="Calibri,Arial" font-size="20" font-weight="normal">ADO.NET</text>
+<path d="M935,315 L815,315" stroke="#555" stroke-width="3"/>
+<polygon points="815,315 828.5067065352902,308.47551698833155 828.5067065352902,321.52448301166845" fill="#555"/>
+<text x="840" y="348" font-family="Calibri,Arial" font-size="20" font-weight="normal">rows</text>
+<path d="M445,315 L325,315" stroke="#555" stroke-width="3"/>
+<polygon points="325,315 338.50670653529016,308.47551698833155 338.50670653529016,321.52448301166845" fill="#555"/>
+<text x="338" y="348" font-family="Calibri,Arial" font-size="20" font-weight="normal">results</text>
+<text x="45" y="444" font-family="Calibri,Arial" font-size="24" font-weight="normal">Local ProductImages folder stores catalogue images; SQL stores relative paths.</text>
+<text x="45" y="475" font-family="Calibri,Arial" font-size="24" font-weight="normal">The development Windows identity owns the database. Application roles do not replace SQL login isolation.</text>
+<text x="45" y="506" font-family="Calibri,Arial" font-size="24" font-weight="normal">Production deployment should place the service behind an authenticated API and use a restricted database identity.</text>
+</svg>

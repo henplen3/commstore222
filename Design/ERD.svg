@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1740" viewBox="0 0 1650 1740">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="57" font-family="Calibri,Arial" font-size="32" font-weight="bold">Cosmetics Store relational model</text>
+<rect x="40" y="110" width="430" height="215" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="40" y="110" width="430" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="54" y="143" font-family="Calibri,Arial" font-size="24" font-weight="bold">CATEGORY</text>
+<text x="54" y="193" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK CategoryID</text>
+<text x="54" y="222" font-family="Calibri,Arial" font-size="22" font-weight="normal">CategoryName UNIQUE</text>
+<text x="54" y="251" font-family="Calibri,Arial" font-size="22" font-weight="normal">Description</text>
+<rect x="1160" y="110" width="430" height="215" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="1160" y="110" width="430" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="1174" y="143" font-family="Calibri,Arial" font-size="24" font-weight="bold">BRAND</text>
+<text x="1174" y="193" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK BrandID</text>
+<text x="1174" y="222" font-family="Calibri,Arial" font-size="22" font-weight="normal">BrandName UNIQUE</text>
+<text x="1174" y="251" font-family="Calibri,Arial" font-size="22" font-weight="normal">Country</text>
+<rect x="590" y="110" width="470" height="360" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="590" y="110" width="470" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="604" y="143" font-family="Calibri,Arial" font-size="24" font-weight="bold">PRODUCT</text>
+<text x="604" y="193" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK ProductID</text>
+<text x="604" y="222" font-family="Calibri,Arial" font-size="22" font-weight="normal">ProductName   Price   CostPrice</text>
+<text x="604" y="251" font-family="Calibri,Arial" font-size="22" font-weight="normal">StockQuantity   ProductImage</text>
+<text x="604" y="280" font-family="Calibri,Arial" font-size="22" font-weight="normal">Description</text>
+<text x="604" y="309" font-family="Calibri,Arial" font-size="22" font-weight="normal">FK CategoryID   FK BrandID</text>
+<rect x="40" y="560" width="430" height="330" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="40" y="560" width="430" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="54" y="593" font-family="Calibri,Arial" font-size="24" font-weight="bold">CUSTOMER</text>
+<text x="54" y="643" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK CustomerID</text>
+<text x="54" y="672" font-family="Calibri,Arial" font-size="22" font-weight="normal">FullName   Email</text>
+<text x="54" y="701" font-family="Calibri,Arial" font-size="22" font-weight="normal">PhoneNumber UNIQUE</text>
+<text x="54" y="730" font-family="Calibri,Arial" font-size="22" font-weight="normal">Address</text>
+<rect x="590" y="560" width="470" height="310" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="590" y="560" width="470" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="604" y="593" font-family="Calibri,Arial" font-size="24" font-weight="bold">ORDER</text>
+<text x="604" y="643" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK OrderID</text>
+<text x="604" y="672" font-family="Calibri,Arial" font-size="22" font-weight="normal">FK CustomerID   FK EmployeeID</text>
+<text x="604" y="701" font-family="Calibri,Arial" font-size="22" font-weight="normal">OrderDate   TotalAmount</text>
+<text x="604" y="730" font-family="Calibri,Arial" font-size="22" font-weight="normal">Status</text>
+<rect x="1160" y="560" width="430" height="345" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="1160" y="560" width="430" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="1174" y="593" font-family="Calibri,Arial" font-size="24" font-weight="bold">EMPLOYEE</text>
+<text x="1174" y="642" font-family="Calibri,Arial" font-size="21" font-weight="normal">PK EmployeeID</text>
+<text x="1174" y="670" font-family="Calibri,Arial" font-size="21" font-weight="normal">FullName   Position   Role</text>
+<text x="1174" y="698" font-family="Calibri,Arial" font-size="21" font-weight="normal">Username UNIQUE   PasswordHash</text>
+<text x="1174" y="726" font-family="Calibri,Arial" font-size="21" font-weight="normal">MustChangePassword   IsActive</text>
+<text x="1174" y="754" font-family="Calibri,Arial" font-size="21" font-weight="normal">CreatedAt</text>
+<rect x="590" y="970" width="470" height="275" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="590" y="970" width="470" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="604" y="1003" font-family="Calibri,Arial" font-size="24" font-weight="bold">ORDER_DETAIL</text>
+<text x="604" y="1053" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK FK OrderID</text>
+<text x="604" y="1082" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK FK ProductID</text>
+<text x="604" y="1111" font-family="Calibri,Arial" font-size="22" font-weight="normal">Quantity   UnitPrice</text>
+<text x="604" y="1140" font-family="Calibri,Arial" font-size="22" font-weight="normal">UnitCostAtSale</text>
+<rect x="40" y="1325" width="480" height="230" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="40" y="1325" width="480" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="54" y="1358" font-family="Calibri,Arial" font-size="24" font-weight="bold">INVENTORY_RECEIPT</text>
+<text x="54" y="1408" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK ReceiptID</text>
+<text x="54" y="1437" font-family="Calibri,Arial" font-size="22" font-weight="normal">FK EmployeeID</text>
+<text x="54" y="1466" font-family="Calibri,Arial" font-size="22" font-weight="normal">ReceiptDate   Note</text>
+<rect x="590" y="1325" width="470" height="230" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="590" y="1325" width="470" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="604" y="1358" font-family="Calibri,Arial" font-size="24" font-weight="bold">INVENTORY_RECEIPT_DETAIL</text>
+<text x="604" y="1408" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK FK ReceiptID</text>
+<text x="604" y="1437" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK FK ProductID</text>
+<text x="604" y="1466" font-family="Calibri,Arial" font-size="22" font-weight="normal">Quantity   UnitCost</text>
+<rect x="1160" y="1325" width="430" height="230" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="1160" y="1325" width="430" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="1174" y="1358" font-family="Calibri,Arial" font-size="24" font-weight="bold">AUDIT_LOG</text>
+<text x="1174" y="1408" font-family="Calibri,Arial" font-size="22" font-weight="normal">PK AuditID   FK EmployeeID</text>
+<text x="1174" y="1437" font-family="Calibri,Arial" font-size="22" font-weight="normal">Action   Details</text>
+<text x="1174" y="1466" font-family="Calibri,Arial" font-size="22" font-weight="normal">CreatedAt</text>
+<path d="M470,205 L590,205" stroke="#555" stroke-width="3"/>
+<polygon points="590,205 576.4932934647098,211.52448301166845 576.4932934647098,198.47551698833155" fill="#555"/>
+<text x="490" y="194" font-family="Calibri,Arial" font-size="20" font-weight="normal">1 : N</text>
+<path d="M1160,205 L1060,205" stroke="#555" stroke-width="3"/>
+<polygon points="1060,205 1073.50670653529,198.47551698833155 1073.50670653529,211.52448301166845" fill="#555"/>
+<text x="1075" y="194" font-family="Calibri,Arial" font-size="20" font-weight="normal">1 : N</text>
+<path d="M470,675 L590,675" stroke="#555" stroke-width="3"/>
+<polygon points="590,675 576.4932934647098,681.5244830116685 576.4932934647098,668.4755169883315" fill="#555"/>
+<text x="490" y="663" font-family="Calibri,Arial" font-size="20" font-weight="normal">1 : N</text>
+<path d="M1160,675 L1060,675" stroke="#555" stroke-width="3"/>
+<polygon points="1060,675 1073.50670653529,668.4755169883315 1073.50670653529,681.5244830116685" fill="#555"/>
+<text x="1075" y="663" font-family="Calibri,Arial" font-size="20" font-weight="normal">1 : N</text>
+<path d="M825,870 L825,970" stroke="#555" stroke-width="3"/>
+<polygon points="825,970 818.4755169883315,956.4932934647098 831.5244830116685,956.4932934647098" fill="#555"/>
+<text x="840" y="928" font-family="Calibri,Arial" font-size="20" font-weight="normal">1 : N</text>
+<polyline points="1060,360 1090,360 1090,1100 1060,1100" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M1090,1100 L1060,1100" stroke="#555" stroke-width="3"/>
+<polygon points="1060,1100 1073.50670653529,1093.4755169883315 1073.50670653529,1106.5244830116685" fill="#555"/>
+<text x="1065" y="960" font-family="Calibri,Arial" font-size="20" font-weight="normal">1:N</text>
+<path d="M520,1445 L590,1445" stroke="#555" stroke-width="3"/>
+<polygon points="590,1445 576.4932934647098,1451.5244830116685 576.4932934647098,1438.4755169883315" fill="#555"/>
+<text x="526" y="1429" font-family="Calibri,Arial" font-size="20" font-weight="normal">1:N</text>
+<polyline points="1060,430 1125,430 1125,1460 1060,1460" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M1125,1460 L1060,1460" stroke="#555" stroke-width="3"/>
+<polygon points="1060,1460 1073.50670653529,1453.4755169883315 1073.50670653529,1466.5244830116685" fill="#555"/>
+<text x="1085" y="1280" font-family="Calibri,Arial" font-size="20" font-weight="normal">1:N</text>
+<path d="M1350,905 L1350,1325" stroke="#555" stroke-width="3"/>
+<polygon points="1350,1325 1343.4755169883315,1311.49329346471 1356.5244830116685,1311.49329346471" fill="#555"/>
+<text x="1365" y="1215" font-family="Calibri,Arial" font-size="20" font-weight="normal">1 : N</text>
+<polyline points="1590,820 1620,820 1620,1590 280,1590 280,1555" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M280,1590 L280,1555" stroke="#555" stroke-width="3"/>
+<polygon points="280,1555 286.52448301166845,1568.50670653529 273.47551698833155,1568.50670653529" fill="#555"/>
+<text x="80" y="1580" font-family="Calibri,Arial" font-size="20" font-weight="normal">1:N</text>
+<text x="45" y="1644" font-family="Calibri,Arial" font-size="24" font-weight="normal">Ten tables and ten foreign keys. Arrows run from parent to child.</text>
+<text x="45" y="1675" font-family="Calibri,Arial" font-size="24" font-weight="normal">The seven original entities are retained; receipt history and audit records extend the same model.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1490" viewBox="0 0 1300 1490">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="57" font-family="Calibri,Arial" font-size="32" font-weight="bold">Login and mandatory first password change</text>
+<rect x="340" y="100" width="620" height="90" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="340" y="100" width="620" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="354" y="133" font-family="Calibri,Arial" font-size="24" font-weight="bold">Enter username and password</text>
+<polygon points="650.0,250 960,320.0 650.0,390 340,320.0" fill="#f5f5f5" stroke="#444" stroke-width="2"/>
+<text x="457" y="323" font-family="Calibri,Arial" font-size="23" font-weight="bold">Fields provided?</text>
+<rect x="340" y="460" width="620" height="100" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="340" y="460" width="620" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="354" y="493" font-family="Calibri,Arial" font-size="24" font-weight="bold">Read active employee and verify PBKDF2</text>
+<polygon points="650.0,650 960,720.0 650.0,790 340,720.0" fill="#f5f5f5" stroke="#444" stroke-width="2"/>
+<text x="457" y="723" font-family="Calibri,Arial" font-size="23" font-weight="bold">Active and valid hash?</text>
+<polygon points="650.0,880 960,950.0 650.0,1020 340,950.0" fill="#f5f5f5" stroke="#444" stroke-width="2"/>
+<text x="457" y="953" font-family="Calibri,Arial" font-size="23" font-weight="bold">Password change due?</text>
+<rect x="25" y="470" width="250" height="170" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="25" y="470" width="250" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="39" y="503" font-family="Calibri,Arial" font-size="24" font-weight="bold">Reject sign in</text>
+<text x="39" y="553" font-family="Calibri,Arial" font-size="22" font-weight="normal">Show error</text>
+<text x="39" y="582" font-family="Calibri,Arial" font-size="22" font-weight="normal">No session</text>
+<rect x="30" y="1100" width="510" height="120" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="30" y="1100" width="510" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="44" y="1133" font-family="Calibri,Arial" font-size="24" font-weight="bold">Change password dialog</text>
+<text x="44" y="1182" font-family="Calibri,Arial" font-size="21" font-weight="normal">Retry invalid entry; cancel ends session</text>
+<rect x="340" y="1320" width="620" height="100" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="340" y="1320" width="620" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="354" y="1353" font-family="Calibri,Arial" font-size="24" font-weight="bold">Open navigation for authenticated role</text>
+<path d="M650,190 L650,250" stroke="#555" stroke-width="3"/>
+<polygon points="650,250 643.4755169883315,236.49329346470984 656.5244830116685,236.49329346470984" fill="#555"/>
+<path d="M650,390 L650,460" stroke="#555" stroke-width="3"/>
+<polygon points="650,460 643.4755169883315,446.49329346470984 656.5244830116685,446.49329346470984" fill="#555"/>
+<text x="675" y="430" font-family="Calibri,Arial" font-size="20" font-weight="normal">Yes</text>
+<path d="M650,560 L650,650" stroke="#555" stroke-width="3"/>
+<polygon points="650,650 643.4755169883315,636.4932934647098 656.5244830116685,636.4932934647098" fill="#555"/>
+<path d="M650,790 L650,880" stroke="#555" stroke-width="3"/>
+<polygon points="650,880 643.4755169883315,866.4932934647098 656.5244830116685,866.4932934647098" fill="#555"/>
+<text x="675" y="835" font-family="Calibri,Arial" font-size="20" font-weight="normal">Yes</text>
+<polyline points="340,320 150,320 150,470" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M150,320 L150,470" stroke="#555" stroke-width="3"/>
+<polygon points="150,470 143.47551698833155,456.49329346470984 156.52448301166845,456.49329346470984" fill="#555"/>
+<text x="220" y="345" font-family="Calibri,Arial" font-size="20" font-weight="normal">No</text>
+<polyline points="340,720 150,720 150,640" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M150,720 L150,640" stroke="#555" stroke-width="3"/>
+<polygon points="150,640 156.52448301166845,653.5067065352902 143.47551698833155,653.5067065352902" fill="#555"/>
+<text x="220" y="755" font-family="Calibri,Arial" font-size="20" font-weight="normal">No</text>
+<polyline points="150,470 150,145 340,145" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M150,145 L340,145" stroke="#555" stroke-width="3"/>
+<polygon points="340,145 326.49329346470984,151.52448301166845 326.49329346470984,138.47551698833155" fill="#555"/>
+<text x="180" y="210" font-family="Calibri,Arial" font-size="20" font-weight="normal">retry</text>
+<polyline points="650,1020 650,1060 285,1060 285,1100" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M285,1060 L285,1100" stroke="#555" stroke-width="3"/>
+<polygon points="285,1100 278.47551698833155,1086.49329346471 291.52448301166845,1086.49329346471" fill="#555"/>
+<text x="450" y="1050" font-family="Calibri,Arial" font-size="20" font-weight="normal">Yes</text>
+<polyline points="960,950 1140,950 1140,1370 960,1370" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M1140,1370 L960,1370" stroke="#555" stroke-width="3"/>
+<polygon points="960,1370 973.5067065352902,1363.4755169883315 973.5067065352902,1376.5244830116685" fill="#555"/>
+<text x="1030" y="940" font-family="Calibri,Arial" font-size="20" font-weight="normal">No</text>
+<polyline points="540,1160 650,1160 650,1320" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M650,1160 L650,1320" stroke="#555" stroke-width="3"/>
+<polygon points="650,1320 643.4755169883315,1306.49329346471 656.5244830116685,1306.49329346471" fill="#555"/>
+<text x="670" y="1230" font-family="Calibri,Arial" font-size="20" font-weight="normal">saved valid password</text>
+</svg>

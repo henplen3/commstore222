@@ -1,0 +1,33 @@
+# Publish the source project and reproducible database scripts only.
+*
+!/.gitignore
+!/.gitattributes
+!/.editorconfig
+!/README.md
+!/CosmeticsStore.sln
+!/RunTests.ps1
+!/CosmeticsStore/
+!/CosmeticsStore/*.cs
+!/CosmeticsStore/*.csproj
+!/CosmeticsStore/App.config
+!/Database/
+!/Database/*.sql
+!/Database/Maintenance.ps1
+!/Design/
+!/Design/*.svg
+!/Design/*.bmml
+
+# Runtime data, build outputs, reports, local evidence and backups stay local.
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.bak
+*.mdf
+*.ldf
+*.log
+*.docx
+*.pdf
+qa/
+Evidence/

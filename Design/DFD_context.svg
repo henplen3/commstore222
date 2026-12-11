@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="720" viewBox="0 0 1450 720">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="57" font-family="Calibri,Arial" font-size="32" font-weight="bold">Context data flow diagram</text>
+<rect x="40" y="130" width="330" height="160" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="40" y="130" width="330" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="54" y="163" font-family="Calibri,Arial" font-size="24" font-weight="bold">Admin</text>
+<text x="54" y="213" font-family="Calibri,Arial" font-size="22" font-weight="normal">Accounts, catalogue, reports</text>
+<rect x="40" y="450" width="330" height="160" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="40" y="450" width="330" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="54" y="483" font-family="Calibri,Arial" font-size="24" font-weight="bold">Sales</text>
+<text x="54" y="533" font-family="Calibri,Arial" font-size="22" font-weight="normal">Customer and sale requests</text>
+<rect x="1060" y="280" width="330" height="180" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="1060" y="280" width="330" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="1074" y="313" font-family="Calibri,Arial" font-size="24" font-weight="bold">Warehouse</text>
+<text x="1074" y="363" font-family="Calibri,Arial" font-size="22" font-weight="normal">Stock receipt details</text>
+<rect x="540" y="265" width="380" height="190" fill="#f5f5f5" stroke="#444444" stroke-width="2"/>
+<rect x="540" y="265" width="380" height="47" fill="#e8e8e8" stroke="#444444" stroke-width="2"/>
+<text x="554" y="298" font-family="Calibri,Arial" font-size="24" font-weight="bold">0 Cosmetics Store</text>
+<text x="554" y="349" font-family="Calibri,Arial" font-size="23" font-weight="normal">Authenticate staff</text>
+<text x="554" y="379" font-family="Calibri,Arial" font-size="23" font-weight="normal">Maintain sales and stock</text>
+<path d="M370,205 L540,290" stroke="#555" stroke-width="3"/>
+<polygon points="540,290 525.0013969075536,289.7952922198434 530.8370719204069,278.1239421941368" fill="#555"/>
+<text x="373" y="180" font-family="Calibri,Arial" font-size="20" font-weight="normal">credentials / changes</text>
+<path d="M540,330 L370,260" stroke="#555" stroke-width="3"/>
+<polygon points="370,260 384.97355135178583,259.1096293381785 380.0051600796304,271.1757224276988" fill="#555"/>
+<text x="375" y="360" font-family="Calibri,Arial" font-size="20" font-weight="normal">reports / confirmations</text>
+<path d="M370,500 L540,410" stroke="#555" stroke-width="3"/>
+<polygon points="540,410 531.1156614577069,422.08588137729004 525.0102104912224,410.5533628850415" fill="#555"/>
+<text x="370" y="550" font-family="Calibri,Arial" font-size="20" font-weight="normal">cart / customer data</text>
+<path d="M540,440 L370,565" stroke="#555" stroke-width="3"/>
+<polygon points="370,565 377.0166503672999,551.7422996857272 384.7467332281303,562.2552123764565" fill="#555"/>
+<text x="365" y="620" font-family="Calibri,Arial" font-size="20" font-weight="normal">invoice / stock result</text>
+<path d="M1060,330 L920,330" stroke="#555" stroke-width="3"/>
+<polygon points="920,330 933.5067065352902,323.47551698833155 933.5067065352902,336.52448301166845" fill="#555"/>
+<text x="925" y="280" font-family="Calibri,Arial" font-size="20" font-weight="normal">receipt / credentials</text>
+<path d="M920,405 L1060,405" stroke="#555" stroke-width="3"/>
+<polygon points="1060,405 1046.49329346471,411.52448301166845 1046.49329346471,398.47551698833155" fill="#555"/>
+<text x="925" y="480" font-family="Calibri,Arial" font-size="20" font-weight="normal">receipt / balance</text>
+</svg>
